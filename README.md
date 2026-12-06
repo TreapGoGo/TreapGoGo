@@ -33,7 +33,7 @@
   </a>
   <a href="https://memestorm.notion.site/">
     <!-- B365_DAY_BADGE_START -->
-    <img src="https://img.shields.io/badge/Status-Day%20352-brightgreen?style=for-the-badge" alt="Status Day 352">
+    <img src="https://img.shields.io/badge/Status-Day%20353-brightgreen?style=for-the-badge" alt="Status Day 353">
     <!-- B365_DAY_BADGE_END -->
   </a>
   <a href="https://memestorm.notion.site/">
